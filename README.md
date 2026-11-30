@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I'm Jimmy (`pen-duo`) — building practical AI agent skills and developer tools.
+I'm Jimmy — building practical AI agent skills and developer tools.
 
 ## Featured Skills
 
