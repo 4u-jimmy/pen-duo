@@ -1,6 +1,8 @@
 ### Hi there 👋
 
-I'm Jimmy — building practical AI agent skills and developer tools.
+I'm **Jimmy彭** (`@jimmypeng-ai`) — 前大厂高级前端工程师，现某研究院高级 Agent 开发工程师。
+
+Building practical **AI Agent skills**, **Vibe Coding workflows**, and **developer tools**.
 
 ## Featured Skills
 
@@ -8,6 +10,6 @@ A growing collection of open-source AI agent skills focused on automated setup, 
 
 | Skill | What it does | Stars |
 | --- | --- | --- |
-| [4u-antigravity-setup](https://github.com/4u-jimmy/4u-antigravity-setup) | Automated preflight diagnostics, Google account region compliance, login troubleshooting, and AI subscription setup for Google Antigravity. | [![GitHub Stars](https://img.shields.io/github/stars/4u-jimmy/4u-antigravity-setup?style=flat&label=Stars)](https://github.com/4u-jimmy/4u-antigravity-setup/stargazers) |
+| [antigravity-setup](https://github.com/jimmypeng-ai/antigravity-setup) | Automated preflight diagnostics, Google account region compliance, login troubleshooting, and AI subscription setup for Google Antigravity. | [![GitHub Stars](https://img.shields.io/github/stars/jimmypeng-ai/antigravity-setup?style=flat&label=Stars)](https://github.com/jimmypeng-ai/antigravity-setup/stargazers) |
 
-[Explore more open-source projects →](https://github.com/4u-jimmy?tab=repositories)
+[Explore more open-source projects →](https://github.com/jimmypeng-ai?tab=repositories)
